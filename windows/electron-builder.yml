@@ -40,5 +40,5 @@ nsis:
   artifactName: 151-machine-windows-setup.${ext}
 publish:
   provider: github
-  owner: FrankTheRagnetto
+  owner: the151universe
   repo: 151-Machine
